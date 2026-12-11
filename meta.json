@@ -1,0 +1,22 @@
+{
+  "app": "Bearable - Symptom Tracker",
+  "domain": "bearable.app",
+  "flows": [
+    { "channel": "Meta", "ad": "Doctors", "headline": "A record your doctor can read.", "paywall_opens_on": "Walk into your appointment with a record", "note": "the appointments reason comes pre-ticked; one question, when the appointment is; an example health summary with export before any price" },
+    { "channel": "Meta", "ad": "Flare-ups", "headline": "Find what’s behind your flare-ups.", "paywall_opens_on": "See what’s behind your flare-ups", "note": "one question, which factors to watch; your Effect-on card with those factors before any price; the paywall says what happens on day 7" },
+    { "channel": "Apple Ads", "term": "fatigue", "headline": "Learn what drains your energy, and what gives it back.", "paywall_opens_on": "Plan your days around your energy", "note": "one question, what drains it; today’s energy logged on a 1–5 scale; the paywall leads with 4.8★ and reviews" }
+  ],
+  "today": { "text": "every install meets the same three-screen carousel, account creation and seven questions, then “Discover hidden trends in your health”", "source": "audit_frames" },
+  "prices": { "yearly": "$34.99", "monthly_equivalent": "$2.92 / month, billed yearly", "monthly": "$6.99", "trial": "7 days", "source": "US App Store listing (In-App Purchases) and their paywall in the ScreensDesign recording, June 2026" },
+  "asks": ["What’s your main reason for using Bearable?"],
+  "paywall": { "headline": "Discover hidden trends in your health", "uses_answers": false },
+  "rebuild": "each ad’s promise opens the first screen and names the paywall, with one question and a first insight before any price, and the account last",
+  "ideas": [
+    { "n": 1, "title": "Open on the ad’s promise, and skip the question it answered", "screen": "Welcome", "outcome": "CR to trial +10–20%" },
+    { "n": 2, "title": "Show a first insight before the paywall", "screen": "First insight", "outcome": "CR to trial +5–15%" },
+    { "n": 3, "title": "Let the paywall name why they came", "screen": "Paywall", "outcome": "CR to trial +5–10%" },
+    { "n": 4, "title": "Say the yearly plan in monthly terms, and what happens on day 7", "screen": "Paywall", "outcome": "ARPU +3–8%" },
+    { "n": 5, "title": "Ask for the account after the first insight", "screen": "Account", "outcome": "CR to trial +3–8%" }
+  ],
+  "outcome": { "cr": "+10–20% trial starts", "arpu": "+3–8% ARPU" }
+}
